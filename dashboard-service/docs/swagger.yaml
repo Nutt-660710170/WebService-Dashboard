@@ -1,0 +1,20 @@
+openapi: 3.0.0
+info:
+  title: Dashboard API
+  version: 1.0.0
+
+paths:
+  /api/v1/oil:
+    get:
+      summary: Get oil prices
+      responses:
+        200:
+          description: success
+          content:
+            application/json:
+              example:
+                status: success
+                data:
+                  - name: Gasohol 95
+                    price: 37.25
+                    updated_at: "2026-04-20T10:00:00Z"
